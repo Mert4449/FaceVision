@@ -397,7 +397,8 @@ def apply_theme(v):
     update_status("Theme applied")
 
 # --- Camera loop (kept functional; UI-focused app still shows last frame if needed) ---
-cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+# CAP_DSHOW yalnızca Windows'ta var; diğer sistemlerde varsayılan backend kullanılır
+cap = cv2.VideoCapture(0, cv2.CAP_DSHOW) if os.name == "nt" else cv2.VideoCapture(0)
 frame_count = 0
 unknown_faces = []
 last_faces = []

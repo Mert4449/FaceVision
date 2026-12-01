@@ -179,3 +179,10 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# FaceVision runtime data (yüz veritabanı ve dışa aktarımlar)
+faces.db
+faces_export.csv
+faces_export.json
+face_*.json
+logs_export.json
+logs_export.csv
