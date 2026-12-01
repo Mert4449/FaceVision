@@ -74,7 +74,3 @@ FaceVision/
 - [ ] Kodu modüllere ayırmak (`db.py`, `recognizer.py`, `ui.py`)
 - [ ] Birden fazla tanınmayan yüzü aynı anda kaydedebilme
 - [ ] Giriş/çıkış kaydı (yoklama) modu
-
-## 👤 Geliştirici
-
-**Mert Sezer** — Özyeğin Üniversitesi, Endüstri Mühendisliği · [GitHub](https://github.com/Mert4449)
