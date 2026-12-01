@@ -9,7 +9,6 @@ Kameradan gelen görüntüde yüzleri algılar, daha önce kaydedilmiş kişiler
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?logo=google&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-> 📸 _Ekran görüntüsü eklenecek:_ uygulamanın bir görüntüsünü `docs/screenshot.png` olarak ekleyip bu satırı `![FaceVision](docs/screenshot.png)` ile değiştirin.
 
 ---
 
